@@ -3,9 +3,9 @@ Development of the Beautifl solution will be conducted 100% locally, **no** code
 Beautifl utilises [Bedrock](https://roots.io/bedrock/), which means the file structure is different from a vanilla Wordpress install. Reading the [Bedrock documentation](https://roots.io/docs/bedrock/master/installation/) is recommended.
 
 ## Required
-[PHP 7.1+](https://www.php.net/manual/en/install.php)
-[Composer](https://getcomposer.org/)
+* [PHP 7.1+](https://www.php.net/manual/en/install.php)
+* [Composer](https://getcomposer.org/)
 
 ## Recommended
-[Local](https://localwp.com/)
-[Visual Studio Code](https://code.visualstudio.com/)
+* [Local](https://localwp.com/)
+* [Visual Studio Code](https://code.visualstudio.com/)
