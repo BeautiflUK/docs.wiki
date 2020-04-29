@@ -1,4 +1,4 @@
-Instructions to configure the Local environment for running and developing the Beautifl project locally
+Instructions to configure the recommended Local environment for running and developing the Beautifl project locally.
 
 ## Steps
 
@@ -26,10 +26,11 @@ Instructions to configure the Local environment for running and developing the B
 
 ## Optional
 
-In order to use XDebug for PHP debugging without needing to install browser extensions, take the following steps:
+In order to use XDebug for PHP debugging without needing to install browser extensions, do the following:
 1. Open conf/php/php.ini.hbs in a text editor
 1. Look for the xdebug config properties (they'll be near the end of the file) and paste the following after the existing entries:
-```xdebug.remote_autostart=1
+```
+xdebug.remote_autostart=1
 xdebug.var_display_max_depth=5
 xdebug.var_display_max_children=256
 xdebug.var_display_max_data=1024
