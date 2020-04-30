@@ -9,3 +9,6 @@ Beautifl utilises [Bedrock](https://roots.io/bedrock/), which means the file str
 ## Recommended
 * [Local](https://localwp.com/)
 * [Visual Studio Code](https://code.visualstudio.com/)
+
+## Next Steps
+[Getting Started](https://github.com/BeautiflUK/docs/wiki/Getting Started)
