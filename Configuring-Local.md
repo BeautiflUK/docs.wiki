@@ -11,20 +11,11 @@ Instructions to configure the recommended Local environment for running and deve
 1. Stop the site
 1. Click the arrow besides the site path (e.g. "/Users/gary/Sites/beautifl") at the top to open it in Finder/Explorer (all paths below are relative to this one)
 1. Open app/public and delete the contents
-1. Open a terminal in app/public and clone the repository, e.g. `git clone [repo url] .`
-1. Run `composer update` and wait for it to finish updating
-1. Copy .env.example to .env
-1. Open the .env file in a text editor and set the correct path for the PHP debugging log
-1. Open https://roots.io/salts.html in a browser and copy the generated salts (in "Env format") over the defaults
-1. Open the database in your preferred GUI
-    1. Choose "Local socket/pipe" (or equivalent) as the connection method
-    1. Copy the "Socket" connection string from the Database tab in Local into the "Socket/Pipe Path" field
-    1. Enter "local" as the database name
-    1. Enter "root" for both the username and password
-1. Unzip the database backup you've been provided with and import it into the local database
+1. Open a terminal
+1. Follow the [Getting Started](https://github.com/BeautiflUK/docs/wiki/Getting-Started) instructions, then return here
 1. Restart the site in Local and click "View Site" to open it in a browser
 
-## Optional
+## Setup Debugging
 
 In order to use XDebug for PHP debugging without needing to install browser extensions, do the following:
 1. Open conf/php/php.ini.hbs in a text editor
@@ -35,6 +26,34 @@ xdebug.var_display_max_depth=5
 xdebug.var_display_max_children=256
 xdebug.var_display_max_data=1024
 ```
+
+### VS Code Configuration
+1. Install the [PHP Debug](https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug) extension in VS Code
+1. Create the configuration either in the workspace (by creating .vscode/launch.json in the project root) or more conveniently, by editing the application-level settings under View > Command Palette... > Debug: Open launch.json
+1. Add the following:
+```
+"launch": {
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Listen for XDebug",
+            "log": false,
+            "type": "php",
+            "request": "launch",
+            "port": 9000,
+            /*"pathMappings": {
+                "/app/public": "${workspaceRoot}"
+            },*/
+            "xdebugSettings": {
+                "max_children": 128,
+                "max_data": 1024,
+                "max_depth": 3,
+                "show_hidden": 1
+            }
+        }
+    ]
+}
+``` 
 
 ## Gotchas
 
