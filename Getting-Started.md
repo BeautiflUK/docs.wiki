@@ -1,4 +1,4 @@
-Beautifl development takes place in local developement environments. The exact steps for initialising your site will depend on your platform of choice (we recommend [Local](https://localwp.com) — see the [configuration guide](https://github.com/BeautiflUK/docs/wiki/Configuring-Local)), but regardless of your setup, the following steps are required:
+The exact steps for initialising your local dev site will depend on your platform of choice (we recommend [Local](https://localwp.com) — see the [configuration guide](https://github.com/BeautiflUK/docs/wiki/Configuring-Local)), but regardless of your setup, the following steps are required:
 
 1. `cd` to your site root folder and clone the repository, e.g. `git clone [repo url] .`
 1. Run `composer install` and wait for it to finish updating
