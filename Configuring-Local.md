@@ -13,6 +13,8 @@ Instructions to configure the recommended Local environment for running and deve
 1. Open app/public and delete the contents
 1. Open a terminal
 1. Follow the [Getting Started](https://github.com/BeautiflUK/docs/wiki/Getting-Started) instructions, then return here
+1. Open conf/nginx/site.conf.hbs in a text editor
+1. Change the root directive from `root   "{{root}}";` to `root   "{{root}}/web";`
 1. Restart the site in Local and click "View Site" to open it in a browser
 
 ## Setup Debugging
