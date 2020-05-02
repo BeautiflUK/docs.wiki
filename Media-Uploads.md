@@ -1,0 +1,1 @@
+All environments are configured to use remote cloud storage. Each environment type uses a separate bucket for security, but all dev environments share access to a single bucket.
