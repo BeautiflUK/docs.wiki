@@ -1,3 +1,3 @@
-For safety and efficiency, outbound emails are disabled for non-production environments through the use of two plugins, Disable Email and Log Email. Sent email messages are viewable in the admin area under Tools > Log Emails.
+For safety and efficiency, outbound emails are disabled for non-production environments through the use of two plugins, [Disable Emails](https://wordpress.org/plugins/disable-emails/) and [Log Emails](https://wordpress.org/plugins/log-emails/). Sent email messages are viewable in the admin area under Tools > Log Emails.
 
 If you need to enable email sending in your dev environment for some specific reason, edit your .env file and move the `disable-emails/disable-emails.php` entry from `ACTIVATED_PLUGINS` to `DISABLED_PLUGINS`.
