@@ -1,6 +1,6 @@
 # Contributing for Beautifl
 
-The following is a set of guidelines for contributing to the Beautifl codebase. These are just guidelines, not rules, use your best judgment where necessary.
+The following is a set of guidelines for contributing to the Beautifl codebase. Beautifl uses [GitLab Flow](https://docs.gitlab.com/ee/workflow/gitlab_flow.html) for commit management.
 
 ## Issues
 
@@ -9,6 +9,8 @@ All project issues are [created](https://github.com/BeautiflUK/wordpress/issues/
 ## Making Changes
 
 ### Step 1: Clone
+
+To get started with your local development environment, you should first clone the main branch of the repository:
 
 ```
 git clone git@github.com:BeautiflUK/wordpress.git
@@ -23,7 +25,7 @@ composer install
 
 ### Step 3: Branch
 
-To keep your development environment organised, create local branches to hold your work. These should be branched directly off of the `develop` branch.
+Create local feature branches to manage your work. These should be branched directly off of the `main` branch and named as "issue-[issue number]", e.g. `issue-70`.
 
 ```sh
 $ git checkout -b my-branch
@@ -96,26 +98,25 @@ for VS Code.
 - [Conventional Commits](https://github.com/lppedd/idea-conventional-commit) for
 JetBrains IDEs (PHPStorm, WebStorm, etc)
 
-### Step 6: Rebase
+### Step 6: Merge
 
-Once you have committed your changes, it is a good idea to use `git rebase`
-(not `git merge`) to synchronize your work with the main repository.
+Once you have committed your changes, you should then use `git merge` to synchronize your work with the main repository.
 
 ```sh
 $ git fetch origin
-$ git rebase origin/develop
+$ git merge origin/main
 ```
 
-This ensures that your working branch has the latest changes from the `develop` branch.
+This ensures that your working branch has the latest changes from the `main` branch.
 
 ### Step 7: Push
-Once your commits are ready to go, merge your working branch to your local `develop`
+Once your commits are ready to go, merge your working branch to your local `main`
 branch and then push to GitHub.
 
 ```sh
-$ git checkout develop
-$ git merge my-branch
-$ git push origin develop
+$ git checkout main
+$ git merge issue-XX
+$ git push origin main
 ```
 
 ### Step 8: Review
@@ -123,3 +124,7 @@ $ git push origin develop
 After pushing to `deploy`, a [GitHub Action](https://github.com/BeautiflUK/wordpress/actions)
 is configured that automatically deploys the code to the staging website. Once the action
 completes, you can review and test your changes in that environment.
+
+### Step 9: Pull Request
+
+Once your changes in the staging environment have been verified, submit a pull request to the production branch, where it will be tagged for release before being deployed to the production environment.
