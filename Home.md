@@ -5,6 +5,7 @@ Beautifl utilises [Bedrock](https://roots.io/bedrock/), which means the file str
 ## Required
 * [PHP 7.1+](https://www.php.net/manual/en/install.php)
 * [Composer](https://getcomposer.org/)
+* [WP-CLI](https://wp-cli.org/#install)
 
 ## Recommended
 * [Local](https://localwp.com/)
