@@ -1,6 +1,6 @@
 # Contributing for Beautifl
 
-The following is a set of guidelines for contributing to the Beautifl codebase. Beautifl uses [GitLab Flow](https://docs.gitlab.com/ee/workflow/gitlab_flow.html) for commit management.
+The following is a set of guidelines for contributing to the Beautifl codebase. Beautifl uses [GitLab Flow](https://docs.gitlab.com/ee/workflow/gitlab_flow.html) for commit management. Examples below are based on the bash commandline environment, but you may use your Git client of preference, e.g. [GitHub Desktop](https://desktop.github.com), [Tower](https://www.git-tower.com), etc.
 
 ## Issues
 
@@ -25,10 +25,10 @@ composer install
 
 ### Step 3: Branch
 
-Create local feature branches to manage your work. These should be branched directly off of the `main` branch and named as "issue-[issue number]", e.g. `issue-70`.
+Create local feature branches to manage your work. These should be branched directly off of the `main` branch and named as "issue-[issue number]".
 
 ```sh
-$ git checkout -b my-branch
+$ git checkout -b issue-XX
 ```
 
 ### Step 4: Code
@@ -58,16 +58,16 @@ Examples of commit messages with semantic prefixes:
 
 Common prefixes:
 
-  - fix: A bug fix
-  - feat: A new feature
-  - docs: Documentation changes
-  - test: Adding missing tests or correcting existing tests
-  - build: Changes that affect the build system
-  - ci: Changes to our CI configuration files and scripts
-  - perf: A code change that improves performance
-  - refactor: A code change that neither fixes a bug nor adds a feature
-  - style: Changes that do not affect the meaning of the code (linting)
-  - vendor: Bumping a dependency like libchromiumcontent or node
+  - `fix`: A bug fix
+  - `feat`: A new feature
+  - `docs`: Documentation changes
+  - `test`: Adding missing tests or correcting existing tests
+  - `build`: Changes that affect the build system
+  - `ci`: Changes to our CI configuration files and scripts
+  - `perf`: A code change that improves performance
+  - `refactor`: A code change that neither fixes a bug nor adds a feature
+  - `style`: Changes that do not affect the meaning of the code (linting)
+  - `vendor`: Bumping a dependency like libchromiumcontent or node
 
 Other things to keep in mind when writing a commit message:
 
@@ -100,7 +100,7 @@ JetBrains IDEs (PHPStorm, WebStorm, etc)
 
 ### Step 6: Merge
 
-Once you have committed your changes, you should then use `git merge` to synchronize your work with the main repository.
+Once you have committed your changes, you should then use `git merge` to synchronize your branch with the latest changes from the GitHub repository.
 
 ```sh
 $ git fetch origin
@@ -110,21 +110,20 @@ $ git merge origin/main
 This ensures that your working branch has the latest changes from the `main` branch.
 
 ### Step 7: Push
-Once your commits are ready to go, merge your working branch to your local `main`
-branch and then push to GitHub.
+Once your commits are ready to go, push your working branch to GitHub.
 
 ```sh
-$ git checkout main
-$ git merge issue-XX
-$ git push origin main
+$ git push origin issue-XX
 ```
 
-### Step 8: Review
+### Step 8: Issue Pull Request
 
-After pushing to `deploy`, a [GitHub Action](https://github.com/BeautiflUK/wordpress/actions)
-is configured that automatically deploys the code to the staging website. Once the action
-completes, you can review and test your changes in that environment.
+Once your changes are ready to be deployed, [submit a pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request#creating-the-pull-request) to the `main` branch, where it will be reviewed and merged or passed back for any requested changes.
 
-### Step 9: Pull Request
+**Note:** The standard Git commandline doesn't support making a pull request on GitHub, so you must use the web interface or a desktop client for this step
 
-Once your changes in the staging environment have been verified, submit a pull request to the production branch, where it will be tagged for release before being deployed to the production environment.
+### Step 9: Review
+
+After being merged to `main`, a [GitHub Action](https://github.com/BeautiflUK/wordpress/actions)
+is configured that automatically deploys the code to the staging website. Once the pull request is merged,
+the deployment will take 2-3 minutes and you can review and test your changes in that environment.
