@@ -126,4 +126,4 @@ Once your changes are ready to be deployed, [submit a pull request](https://docs
 
 After being merged to `main`, a [GitHub Action](https://github.com/BeautiflUK/wordpress/actions)
 is configured that automatically deploys the code to the staging website. Once the pull request is merged,
-the deployment will take 2-3 minutes and you can review and test your changes in that environment.
+the deployment will take 2-3 minutes to execute, after which you can review and test your changes in that environment.
